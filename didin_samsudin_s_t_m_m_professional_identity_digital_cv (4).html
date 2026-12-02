@@ -1,0 +1,1351 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Didin Samsudin, S.T., M.M. — Public Administration, Data & IT Operations Specialist</title>
+  <meta name="description" content="Portofolio digital dan identitas profesional Didin Samsudin, S.T., M.M. — Spesialis Administrasi Publik, Manajemen Operasional, dan Pengolahan Data berbasis di Kota Bogor." />
+  <meta property="og:title" content="Didin Samsudin, S.T., M.M. — Professional Identity & Digital Portfolio" />
+  <meta property="og:description" content="Menjembatani Tata Kelola Administrasi Publik, Strategi Manajemen, dan Pengolahan Data Berbasis Teknologi Informasi." />
+  <meta property="og:type" content="profile" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            navy: {
+              950: '#071120',
+              900: '#0B192C',
+              800: '#132844',
+              700: '#1E3E62',
+            },
+            emerald: {
+              600: '#0F766E',
+              700: '#0D5C56',
+              50: '#F0FDFA',
+            },
+            gold: {
+              600: '#92400E',
+              500: '#B45309',
+              100: '#FEF3C7',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Subtle Executive Grid Pattern */
+    .bg-executive-grid {
+      background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Smooth Modal Animation */
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.96) translateY(8px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-modal {
+      animation: modalFadeIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Print-Ready Styles for Smart CV PDF Export */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 11pt !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      .print-container {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+      section {
+        page-break-inside: avoid;
+        padding-top: 1rem !important;
+        padding-bottom: 1rem !important;
+      }
+    }
+  </style>
+
+  <!-- Structured Data (Person Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Didin Samsudin, S.T., M.M.",
+    "jobTitle": "Public Administration & Data Operations Specialist",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kota Bogor",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Universitas Pakuan"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "UIN Sunan Gunung Djati Bandung"
+      }
+    ],
+    "knowsAbout": ["Public Administration", "Management", "Informatics Engineering", "SQL", "Data Analysis", "IT Operations"]
+  }
+  </script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 antialiased selection:bg-navy-900 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-[0_1px_3px_rgba(0,0,0,0.02)] no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between">
+      <!-- Brand Monogram -->
+      <a href="#top" class="flex items-center gap-3.5 group">
+        <div class="w-10 h-10 rounded-xl bg-navy-900 text-white font-display font-bold text-base tracking-wider flex items-center justify-center shadow-sm ring-1 ring-navy-900/10 group-hover:bg-emerald-700 transition-colors">
+          DS
+        </div>
+        <div>
+          <p class="font-display font-bold text-navy-900 text-sm sm:text-[15px] leading-tight tracking-tight">Didin Samsudin</p>
+          <p class="text-[11px] text-slate-500 font-medium tracking-wide">S.T., M.M. • Executive Profile</p>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex items-center gap-7 text-[13.5px] font-medium text-slate-600">
+        <a href="#about" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_about">Tentang</a>
+        <a href="#expertise" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_expertise">Kompetensi</a>
+        <a href="#journey" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_journey">Perjalanan Karier</a>
+        <a href="#education" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_education">Pendidikan & Pelatihan</a>
+        <a href="#smart-cv" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_cv">Smart CV</a>
+        <a href="#collaborate" class="hover:text-navy-900 transition-colors py-1 border-b-2 border-transparent hover:border-emerald-600" data-i18n="nav_contact">Kolaborasi</a>
+      </nav>
+
+      <!-- Action Controls: Language Toggle & Quick Digital Card -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Bilingual Switcher -->
+        <div class="inline-flex rounded-lg bg-slate-100 p-1 border border-slate-200/80" role="group" aria-label="Language Switcher">
+          <button type="button" id="btn-id" onclick="setLanguage('id')" class="px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-navy-900 shadow-sm transition-all">
+            ID
+          </button>
+          <button type="button" id="btn-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-navy-900 transition-all">
+            EN
+          </button>
+        </div>
+
+        <!-- Digital Card Modal Trigger -->
+        <button type="button" onclick="toggleModal('card-modal', true)" class="inline-flex items-center gap-2 px-3 py-2 rounded-xl border border-slate-200 bg-white text-slate-700 hover:border-navy-900 hover:text-navy-900 text-xs font-semibold shadow-2xs transition-colors" title="Kartu Nama Digital / Digital Business Card" aria-label="Kartu Nama Digital">
+          <svg class="w-4 h-4 text-emerald-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2M15 11h3m-3 4h2"/></svg>
+          <span class="hidden lg:inline" data-i18n="nav_card">Kartu Digital</span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100" aria-label="Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-1">
+      <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_about">Tentang</a>
+      <a href="#expertise" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_expertise">Kompetensi</a>
+      <a href="#journey" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_journey">Perjalanan Karier</a>
+      <a href="#education" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_education">Pendidikan & Pelatihan</a>
+      <a href="#smart-cv" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_cv">Smart CV</a>
+      <a href="#collaborate" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50" data-i18n="nav_contact">Kolaborasi</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top">
+
+    <!-- H.1 HERO SECTION (WHO I AM) -->
+    <section class="relative overflow-hidden bg-white bg-executive-grid border-b border-slate-200/90 pt-10 pb-16 sm:pt-16 sm:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Left Column: Identity & Value Proposition -->
+          <div class="lg:col-span-8 space-y-6">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/[0.03] border border-slate-200/90 text-slate-700 text-xs font-semibold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-emerald-600 ring-4 ring-emerald-600/15"></span>
+              <span data-i18n="hero_badge">Kota Bogor, Jawa Barat • Tersedia untuk Kolaborasi Profesional</span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-navy-900 tracking-tight leading-[1.15]">
+                Didin Samsudin, <span class="text-slate-600 font-bold">S.T., M.M.</span>
+              </h1>
+              <p class="font-display font-semibold text-lg sm:text-[22px] text-emerald-700 leading-snug" data-i18n="hero_headline">
+                Spesialis Administrasi Publik, Manajemen Operasional & Pengolahan Data
+              </p>
+            </div>
+
+            <p class="text-slate-600 text-base sm:text-[17px] leading-relaxed max-w-2xl border-l-2 border-emerald-600/60 pl-4" data-i18n="hero_statement">
+              Menjembatani tata kelola administrasi pemerintahan lintas sektor dengan ketajaman manajemen strategis (M.M.) dan fondasi rekayasa informatika serta analisis data berbasis SQL (S.T.) untuk mendukung pelayanan publik yang terstruktur, akurat, dan adaptif.
+            </p>
+
+            <!-- Core Pillars Chips -->
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3.5 py-1.5 rounded-lg bg-white text-slate-700 text-xs sm:text-[13px] font-medium border border-slate-200/90 shadow-2xs" data-i18n="pill_1">Tata Kelola Administrasi Publik</span>
+              <span class="px-3.5 py-1.5 rounded-lg bg-white text-slate-700 text-xs sm:text-[13px] font-medium border border-slate-200/90 shadow-2xs" data-i18n="pill_2">Manajemen Strategis & Operasional</span>
+              <span class="px-3.5 py-1.5 rounded-lg bg-white text-slate-700 text-xs sm:text-[13px] font-medium border border-slate-200/90 shadow-2xs" data-i18n="pill_3">Pengolahan Data & SQL</span>
+              <span class="px-3.5 py-1.5 rounded-lg bg-white text-slate-700 text-xs sm:text-[13px] font-medium border border-slate-200/90 shadow-2xs" data-i18n="pill_4">Dukungan Sistem & IT Office</span>
+            </div>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-wrap items-center gap-3 pt-2 no-print">
+              <a href="#smart-cv" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy-900 text-white font-semibold text-sm hover:bg-navy-800 shadow-sm transition-all">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <span data-i18n="cta_cv">Lihat & Cetak Smart CV</span>
+              </a>
+              <a href="#expertise" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-700 text-white font-semibold text-sm hover:bg-emerald-600 shadow-sm transition-all">
+                <span data-i18n="cta_expertise">Eksplorasi Kompetensi</span>
+              </a>
+              <a href="#collaborate" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white text-navy-900 border border-slate-300 font-semibold text-sm hover:bg-slate-50 transition-all">
+                <span data-i18n="cta_contact">Hubungi Saya</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Visual Identity Card & Photo Uploader / Monogram -->
+          <div class="lg:col-span-4">
+            <div class="bg-white rounded-2xl border border-slate-200/90 shadow-[0_12px_32px_-8px_rgba(11,25,44,0.08)] overflow-hidden">
+              <!-- Executive Card Top Accent Bar -->
+              <div class="h-16 bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 relative">
+                <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:12px_12px]"></div>
+              </div>
+
+              <div class="px-6 pb-6 -mt-11 flex flex-col items-center text-center relative">
+                <!-- Photo / Monogram Container -->
+                <div class="relative group mb-3.5">
+                  <div id="avatar-wrapper" class="w-28 h-36 rounded-2xl overflow-hidden bg-gradient-to-br from-navy-900 to-navy-800 text-white flex flex-col items-center justify-center shadow-md ring-4 ring-white">
+                    <!-- Google Drive direct image URL from ID: 1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD -->
+                    <img src="https://drive.google.com/uc?export=view&id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD" data-thumb="https://drive.google.com/thumbnail?id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD&sz=w1000" alt="Foto Profil Didin Samsudin, S.T., M.M." referrerpolicy="no-referrer" class="w-full h-full object-cover object-top" onerror="if (!this.dataset.triedThumb && this.dataset.thumb) { this.dataset.triedThumb = '1'; this.src = this.dataset.thumb; } else { this.style.display='none'; this.nextElementSibling.style.display='flex'; }" />
+                    <div class="hidden w-full h-full flex-col items-center justify-center">
+                      <span class="font-display font-extrabold text-3xl tracking-wider">DS</span>
+                      <span class="text-[10px] uppercase tracking-widest text-emerald-300 font-semibold mt-0.5">S.T., M.M.</span>
+                    </div>
+                  </div>
+                  <!-- Optional Local Photo Upload Trigger (Privacy Safe) -->
+                  <label for="photo-upload" class="no-print absolute -bottom-2 -right-2 bg-white hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 border border-slate-200 rounded-xl p-2 shadow-sm cursor-pointer transition-colors" title="Ganti Foto Profil (Lokal Browser)">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                    <input type="file" id="photo-upload" accept="image/*" class="hidden" onchange="handlePhotoUpload(event)">
+                  </label>
+                </div>
+
+                <h2 class="font-display font-bold text-lg text-navy-900">Didin Samsudin, S.T., M.M.</h2>
+                <p class="text-xs text-slate-500 font-medium mt-0.5" data-i18n="card_role">Pranata Komputer & Analis Operasional</p>
+
+                <div class="w-full border-t border-slate-100 my-4"></div>
+
+                <!-- Key Verified Highlights -->
+                <dl class="w-full divide-y divide-slate-100/80 text-xs">
+                  <div class="flex justify-between items-start gap-4 py-2">
+                    <dt class="text-slate-500 text-left shrink-0" data-i18n="meta_edu_label">Pendidikan Tertinggi</dt>
+                    <dd class="font-semibold text-navy-900 text-right leading-snug">S2 Manajemen (2020)</dd>
+                  </div>
+                  <div class="flex justify-between items-start gap-4 py-2">
+                    <dt class="text-slate-500 text-left shrink-0" data-i18n="meta_tech_label">Latar Belakang Teknis</dt>
+                    <dd class="font-semibold text-navy-900 text-right leading-snug">S1 Teknik Informatika (2013)</dd>
+                  </div>
+                  <div class="flex justify-between items-start gap-4 py-2">
+                    <dt class="text-slate-500 text-left shrink-0" data-i18n="meta_exp_label">Pengabdian Publik</dt>
+                    <dd class="font-semibold text-emerald-700 text-right leading-snug" data-i18n="meta_exp_val">2014 – Sekarang (4 Dinas)</dd>
+                  </div>
+                  <div class="flex justify-between items-start gap-4 py-2">
+                    <dt class="text-slate-500 text-left shrink-0" data-i18n="meta_loc_label">Domisili</dt>
+                    <dd class="font-semibold text-navy-900 text-right leading-snug">Kota Bogor, Indonesia</dd>
+                  </div>
+                </dl>
+
+                <button type="button" onclick="downloadVCard()" class="no-print mt-5 w-full py-2.5 px-4 rounded-xl bg-slate-50 hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-200 hover:border-navy-900 text-xs font-semibold flex items-center justify-center gap-2 transition-all">
+                  <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span data-i18n="btn_vcard">Simpan Kontak (vCard .vcf)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Executive Verified Summary Strip -->
+        <div class="mt-12 pt-8 border-t border-slate-200/80 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+          <div class="p-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="stat_1_lbl">Kualifikasi Akademis</p>
+            <p class="font-display font-bold text-navy-900 text-base sm:text-lg mt-1">S1 TI & S2 Manajemen</p>
+            <p class="text-xs text-slate-500 mt-0.5" data-i18n="stat_1_sub">Multidisiplin Teknologi & Bisnis</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="stat_2_lbl">Pengalaman Sektor Publik</p>
+            <p class="font-display font-bold text-emerald-700 text-base sm:text-lg mt-1" data-i18n="stat_2_val">4 Perangkat Daerah</p>
+            <p class="text-xs text-slate-500 mt-0.5" data-i18n="stat_2_sub">ESDM, Dishub, Disdagin & DPKP Kab. Bogor</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="stat_3_lbl">Pengalaman Korporasi</p>
+            <p class="font-display font-bold text-navy-900 text-base sm:text-lg mt-1" data-i18n="stat_3_val">2 Perusahaan Ritel</p>
+            <p class="text-xs text-slate-500 mt-0.5" data-i18n="stat_3_sub">IT Office & Trading Officer</p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50/90 border border-slate-200/70">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400" data-i18n="stat_4_lbl">Fokus Pengembangan</p>
+            <p class="font-display font-bold text-navy-900 text-base sm:text-lg mt-1">Pranata Komputer & Data</p>
+            <p class="text-xs text-slate-500 mt-0.5" data-i18n="stat_4_sub">Sistem Informasi, SQL & Tata Kelola</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H.2 ABOUT SECTION (STORYTELLING & PROFESSIONAL NARRATIVE) -->
+    <section id="about" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          <div class="lg:col-span-4 space-y-3">
+            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="about_kicker">Profil Profesional</p>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900" data-i18n="about_title">Sinergi Disiplin Teknologi & Tata Kelola Manajemen</h2>
+            <p class="text-sm text-slate-500 leading-relaxed" data-i18n="about_sub">
+              Rekam jejak lintas sektor swasta ritel dan empat perangkat daerah strategis di Kabupaten Bogor.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 space-y-5 text-slate-700 text-base leading-relaxed bg-white p-6 sm:p-9 rounded-2xl border border-slate-200/90 shadow-xs">
+            <p data-i18n="about_p1">
+              Saya adalah seorang profesional administrasi, tata kelola sistem informasi, dan manajemen operasional dengan latar belakang akademis multidisiplin: <strong>Sarjana Teknik Informatika (S.T.)</strong> dari UIN Sunan Gunung Djati Bandung dan <strong>Magister Manajemen (M.M.)</strong> dari Universitas Pakuan Bogor. Kombinasi kompetensi ini membentuk pola kerja yang sistematis, berbasis data, serta berorientasi pada efektivitas organisasi.
+            </p>
+            <p data-i18n="about_p2">
+              Perjalanan karier saya dimulai dari sektor ritel modern sebagai <em>Trading Officer</em> di PT. Yomart Rukun Selalu dan <em>IT Office</em> di PT. Sumber Alfaria Trijaya, yang mengasah ketelitian operasional serta pemahaman infrastruktur teknologi informasi perkantoran. Sejak tahun 2014, saya mendedikasikan kompetensi saya di lingkungan Pemerintah Kabupaten Bogor—berturut-turut di <strong>Dinas ESDM</strong>, <strong>Dinas Perhubungan</strong>, dan <strong>Dinas Perdagangan dan Perindustrian</strong> sebagai Pelaksana Administrasi, serta sejak Januari 2024 mengemban amanah sebagai <strong>Pranata Komputer</strong> di <strong>Dinas Perumahan dan Kawasan Permukiman Kabupaten Bogor</strong>.
+            </p>
+            <p data-i18n="about_p3">
+              Untuk menjawab kebutuhan modernisasi birokrasi dan analisis kebijakan berbasis bukti, saya terus memperbarui kapabilitas teknis melalui pelatihan pengolahan data dan basis data (<em>Fundamental SQL</em> dan <em>Data Analyst Fundamentals</em>), serta aktif mengikuti forum strategis seputar kewirausahaan, daya saing ekonomi daerah, dan inovasi pendidikan abad ke-21.
+            </p>
+
+            <!-- Ethical Disclaimer Banner -->
+            <div class="mt-4 p-4 rounded-xl bg-amber-50/80 border border-amber-200/80 flex items-start gap-3 text-xs text-amber-900">
+              <svg class="w-4 h-4 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <p data-i18n="ethical_note">
+                <strong>Catatan Etika & Independensi:</strong> Situs ini merupakan portofolio dan identitas profesional pribadi milik Didin Samsudin, S.T., M.M. Seluruh informasi disusun berdasarkan rekam jejak terverifikasi dan tidak merupakan pernyataan atau representasi resmi dari instansi pemerintah tempat bekerja.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H.3 EXPERTISE CENTER (WHAT I DO & WHAT I CAN SOLVE) -->
+    <section id="expertise" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl space-y-3 mb-12">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="exp_kicker">Pusat Kompetensi</p>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900" data-i18n="exp_title">Kapabilitas Inti & Solusi Operasional</h2>
+          <p class="text-slate-600 text-sm sm:text-base" data-i18n="exp_sub">
+            Setiap klaster kompetensi didukung langsung oleh latar belakang pendidikan formal, sertifikasi pelatihan, dan pengalaman kerja nyata.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Cluster 1 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-emerald-600/50 transition-all flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="w-11 h-11 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="c1_title">Tata Kelola Administrasi Pemerintahan</h3>
+              <p class="text-sm text-slate-600 leading-relaxed" data-i18n="c1_desc">
+                Pengelolaan korespondensi kedinasan, kearsipan terstruktur, dokumentasi program kerja, serta koordinasi layanan administrasi publik yang tertib dan akuntabel.
+              </p>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 text-xs space-y-1.5">
+                <p class="font-semibold text-navy-900" data-i18n="label_problem">Masalah yang Diselesaikan:</p>
+                <p class="text-slate-600" data-i18n="c1_solve">Meminimalisir hambatan birokrasi internal melalui standarisasi alur dokumen dan ketepatan pelaporan lintas unit.</p>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/80 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Disdagin Kab. Bogor</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Dishub Kab. Bogor</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Dinas ESDM Kab. Bogor</span>
+            </div>
+          </div>
+
+          <!-- Cluster 2 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-emerald-600/50 transition-all flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="c2_title">Manajemen Operasional & Pengembangan Bisnis</h3>
+              <p class="text-sm text-slate-600 leading-relaxed" data-i18n="c2_desc">
+                Perencanaan operasional, evaluasi efisiensi kerja, serta pemahaman dinamika perdagangan, ritel, dan pengembangan potensi ekonomi daerah.
+              </p>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 text-xs space-y-1.5">
+                <p class="font-semibold text-navy-900" data-i18n="label_problem">Masalah yang Diselesaikan:</p>
+                <p class="text-slate-600" data-i18n="c2_solve">Menyelaraskan eksekusi harian di lapangan dengan target strategis organisasi dan kepatuhan regulasi.</p>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/80 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900/10 text-navy-900 text-[11px] font-semibold">S2 Manajemen (Univ. Pakuan)</span>
+              <span class="px-2.5 py-1 rounded-md bg-navy-900/10 text-navy-900 text-[11px] font-semibold">Trading Officer (Yomart)</span>
+            </div>
+          </div>
+
+          <!-- Cluster 3 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-emerald-600/50 transition-all flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="w-11 h-11 rounded-xl bg-navy-900 text-white flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="c3_title">Pengolahan Data & Kueri Basis Data (SQL)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed" data-i18n="c3_desc">
+                Ekstraksi, pembersihan, dan pengorganisasian data terstruktur menggunakan perintah SQL (SELECT) serta prinsip dasar analisis data untuk penyusunan laporan manajerial.
+              </p>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 text-xs space-y-1.5">
+                <p class="font-semibold text-navy-900" data-i18n="label_problem">Masalah yang Diselesaikan:</p>
+                <p class="text-slate-600" data-i18n="c3_solve">Mengubah kumpulan data mentah administratif menjadi rekapitulasi yang rapi, valid, dan siap dievaluasi pimpinan.</p>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/80 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Fundamental SQL</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-semibold">Data Analyst Fundamentals</span>
+            </div>
+          </div>
+
+          <!-- Cluster 4 -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-emerald-600/50 transition-all flex flex-col justify-between">
+            <div class="space-y-4">
+              <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-navy-900" data-i18n="c4_title">Dukungan Infrastruktur IT & Digitalisasi Perkantoran</h3>
+              <p class="text-sm text-slate-600 leading-relaxed" data-i18n="c4_desc">
+                Pemecahan masalah perangkat lunak dan keras perkantoran, optimalisasi alur kerja digital, serta adaptasi sistem informasi manajemen.
+              </p>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200/70 text-xs space-y-1.5">
+                <p class="font-semibold text-navy-900" data-i18n="label_problem">Masalah yang Diselesaikan:</p>
+                <p class="text-slate-600" data-i18n="c4_solve">Menjaga kelangsungan operasional sistem kerja harian serta menjembatani komunikasi antara pengguna non-teknis dan tim IT.</p>
+              </div>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-200/80 flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-1 rounded-md bg-navy-900/10 text-navy-900 text-[11px] font-semibold">Pranata Komputer (DPKP)</span>
+              <span class="px-2.5 py-1 rounded-md bg-navy-900/10 text-navy-900 text-[11px] font-semibold">S1 Teknik Informatika</span>
+              <span class="px-2.5 py-1 rounded-md bg-navy-900/10 text-navy-900 text-[11px] font-semibold">IT Office (Alfamart)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H.4 PROFESSIONAL JOURNEY (TIMELINE WITH FILTER) -->
+    <section id="journey" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="space-y-2">
+            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="journey_kicker">Rekam Jejak Kronologis</p>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-900" data-i18n="journey_title">Perjalanan Karier & Pengalaman Kerja</h2>
+          </div>
+
+          <!-- Sector Filter Buttons -->
+          <div class="flex flex-wrap gap-2 no-print" role="tablist">
+            <button type="button" onclick="filterExperience('all')" id="filter-all" class="exp-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-900 text-white shadow-sm transition-all" data-i18n="filter_all">
+              Semua (6)
+            </button>
+            <button type="button" onclick="filterExperience('gov')" id="filter-gov" class="exp-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all" data-i18n="filter_gov">
+              Pemerintahan (4)
+            </button>
+            <button type="button" onclick="filterExperience('private')" id="filter-private" class="exp-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all" data-i18n="filter_private">
+              Sektor Swasta (2)
+            </button>
+          </div>
+        </div>
+
+        <!-- Timeline Cards Container -->
+        <div id="experience-list" class="space-y-5 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-slate-200">
+          <!-- Rendered dynamically via JS for seamless bilingual & filtering support -->
+        </div>
+      </div>
+    </section>
+
+    <!-- H.7 EDUCATION & CERTIFICATION / SEMINARS -->
+    <section id="education" class="py-16 sm:py-20 bg-white border-b border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+          
+          <!-- Left: Formal Education -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="space-y-2">
+              <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="edu_kicker">Fondasi Akademis</p>
+              <h2 class="font-display font-bold text-2xl text-navy-900" data-i18n="edu_title">Riwayat Pendidikan</h2>
+            </div>
+
+            <div class="space-y-4">
+              <!-- S2 -->
+              <div class="p-5 rounded-2xl bg-slate-50 border-l-4 border-l-navy-900 border border-slate-200">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="px-2.5 py-0.5 rounded-md bg-navy-900 text-white text-[11px] font-bold">2020</span>
+                  <span class="text-xs font-medium text-emerald-700" data-i18n="deg_s2">Magister (S2)</span>
+                </div>
+                <h3 class="font-display font-bold text-base text-navy-900">Universitas Pakuan</h3>
+                <p class="text-sm text-slate-600 font-medium" data-i18n="maj_s2">Program Studi Manajemen (M.M.)</p>
+              </div>
+
+              <!-- S1 -->
+              <div class="p-5 rounded-2xl bg-slate-50 border-l-4 border-l-emerald-600 border border-slate-200">
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="px-2.5 py-0.5 rounded-md bg-emerald-600 text-white text-[11px] font-bold">2013</span>
+                  <span class="text-xs font-medium text-emerald-700" data-i18n="deg_s1">Sarjana (S1)</span>
+                </div>
+                <h3 class="font-display font-bold text-base text-navy-900">UIN Sunan Gunung Djati Bandung</h3>
+                <p class="text-sm text-slate-600 font-medium" data-i18n="maj_s1">Program Studi Teknik Informatika (S.T.)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Training, Technical Courses & Seminars -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="space-y-2">
+              <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="cert_kicker">Pengembangan Kompetensi</p>
+              <h2 class="font-display font-bold text-2xl text-navy-900" data-i18n="cert_title">Pelatihan Teknis & Seminar</h2>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+              <!-- Training 1 -->
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+                </div>
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded bg-emerald-600/10 text-emerald-700 text-[11px] font-bold mb-1" data-i18n="tag_training">Pelatihan Teknis Data</span>
+                  <h3 class="font-display font-bold text-base text-navy-900">Fundamental SQL with SELECT Statement</h3>
+                  <p class="text-xs text-slate-600 mt-1" data-i18n="tr1_desc">Penguasaan kueri dasar ekstraksi, pemfilteran, dan pengurutan data relasional untuk kebutuhan pelaporan.</p>
+                </div>
+              </div>
+
+              <!-- Training 2 -->
+              <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                </div>
+                <div>
+                  <span class="inline-block px-2 py-0.5 rounded bg-emerald-600/10 text-emerald-700 text-[11px] font-bold mb-1" data-i18n="tag_training">Pelatihan Teknis Data</span>
+                  <h3 class="font-display font-bold text-base text-navy-900">Belajar Menerapkan Dasar Pengolahan Data Untuk Seorang Data Analyst</h3>
+                  <p class="text-xs text-slate-600 mt-1" data-i18n="tr2_desc">Metodologi pembersihan, validasi, dan penyusunan struktur data siap analisis bagi pengambil keputusan.</p>
+                </div>
+              </div>
+
+              <!-- Seminars Group -->
+              <div class="p-5 rounded-2xl bg-white border border-slate-200 space-y-4">
+                <div class="flex items-center justify-between">
+                  <span class="text-xs font-bold uppercase tracking-wider text-navy-900" data-i18n="sem_header">Seminar Nasional & Internasional</span>
+                  <span class="text-xs text-slate-400">3 Forum</span>
+                </div>
+                <ul class="space-y-3.5 text-sm">
+                  <li class="flex items-start gap-3">
+                    <span class="w-2 h-2 rounded-full bg-gold-500 mt-2 shrink-0"></span>
+                    <div>
+                      <p class="font-semibold text-slate-800">Seminar Internasional: "Developing Entrepreneurship Through Value Added Business And Innovation Towards Global Economics"</p>
+                      <p class="text-xs text-slate-500 mt-0.5" data-i18n="sem1_note">Fokus pada inovasi nilai tambah bisnis dan daya saing ekonomi global.</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600 mt-2 shrink-0"></span>
+                    <div>
+                      <p class="font-semibold text-slate-800">Seminar Nasional: "Pengembangan Eco Tourism Dalam Rangka Peningkatan Daya Saing Ekonomi Daerah"</p>
+                      <p class="text-xs text-slate-500 mt-0.5" data-i18n="sem2_note">Relevan dengan penguatan sektor ekonomi dan potensi wilayah daerah.</p>
+                    </div>
+                  </li>
+                  <li class="flex items-start gap-3">
+                    <span class="w-2 h-2 rounded-full bg-navy-900 mt-2 shrink-0"></span>
+                    <div>
+                      <p class="font-semibold text-slate-800">Seminar: "The Power Of Motivation in Accelerating the Achievement of 21st Century Education Goals"</p>
+                      <p class="text-xs text-slate-500 mt-0.5" data-i18n="sem3_note">Pengembangan kapasitas sumber daya manusia dan pembelajaran berkelanjutan.</p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- H.11 SMART CV SECTION (INTERACTIVE COMPACT/FULL + PRINT PDF) -->
+    <section id="smart-cv" class="py-16 sm:py-20 bg-slate-100/80 border-b border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Toolbar -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 no-print">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-emerald-600">Smart CV Engine</p>
+            <h2 class="font-display font-bold text-2xl text-navy-900" data-i18n="cv_title">Curriculum Vitae Interaktif</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5">
+            <!-- Mode Toggle: Full vs Compact -->
+            <div class="inline-flex rounded-xl bg-white p-1 border border-slate-200 shadow-sm">
+              <button type="button" id="cv-mode-full" onclick="setCvMode('full')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white transition-all" data-i18n="cv_full">
+                CV Lengkap
+              </button>
+              <button type="button" id="cv-mode-compact" onclick="setCvMode('compact')" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-all" data-i18n="cv_compact">
+                Ringkasan 1 Halaman
+              </button>
+            </div>
+
+            <!-- Print / Save PDF Button -->
+            <button type="button" onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-sm transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+              <span data-i18n="cv_print">Cetak / Simpan PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Printable Executive CV Document Sheet -->
+        <div class="print-container bg-white rounded-2xl border border-slate-200 shadow-md p-6 sm:p-10 space-y-6">
+          <!-- CV Header -->
+          <div class="border-b-2 border-navy-900 pb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div id="cv-avatar-wrapper" class="w-16 h-20 sm:w-20 sm:h-24 rounded-xl overflow-hidden bg-navy-900 text-white flex items-center justify-center shrink-0 border border-slate-200 shadow-xs">
+                <!-- Google Drive direct image URL for Smart CV -->
+                <img src="https://drive.google.com/uc?export=view&id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD" data-thumb="https://drive.google.com/thumbnail?id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD&sz=w1000" alt="Foto Didin Samsudin, S.T., M.M." referrerpolicy="no-referrer" class="w-full h-full object-cover object-top" onerror="if (!this.dataset.triedThumb && this.dataset.thumb) { this.dataset.triedThumb = '1'; this.src = this.dataset.thumb; } else { this.style.display='none'; this.nextElementSibling.style.display='flex'; }" />
+                <span class="hidden font-display font-bold text-xl">DS</span>
+              </div>
+              <div>
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900">DIDIN SAMSUDIN, S.T., M.M.</h3>
+                <p class="text-sm font-semibold text-emerald-700 mt-1" data-i18n="hero_headline">
+                  Spesialis Administrasi Publik, Manajemen Operasional & Pengolahan Data
+                </p>
+              </div>
+            </div>
+            <div class="text-xs text-slate-600 space-y-1 sm:text-right">
+              <p><strong>Domisili:</strong> Kota Bogor, Jawa Barat</p>
+              <p><strong>Telepon / WA:</strong> +62 878-2578-0257</p>
+              <p><strong>Email:</strong> dien.prolap@gmail.com</p>
+            </div>
+          </div>
+
+          <!-- CV Summary -->
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-2" data-i18n="cv_sec_summary">Ringkasan Profesional</h4>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed" data-i18n="cv_summary_text">
+              Profesional Pranata Komputer, administrasi publik, dan manajemen operasional dengan gelar Magister Manajemen (Universitas Pakuan) dan Sarjana Teknik Informatika (UIN Sunan Gunung Djati Bandung). Berpengalaman lebih dari 10 tahun di empat instansi Pemerintah Kabupaten Bogor (Dinas ESDM, Dinas Perhubungan, Dinas Perdagangan dan Perindustrian, serta Dinas Perumahan dan Kawasan Permukiman), didukung pengalaman sektor ritel sebagai IT Office dan Trading Officer, serta kompetensi pengolahan data berbasis SQL.
+            </p>
+          </div>
+
+          <!-- CV Experience -->
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-3 border-b border-slate-200 pb-1" data-i18n="cv_sec_exp">Pengalaman Kerja</h4>
+            <div id="cv-exp-container" class="space-y-3 text-xs sm:text-sm">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <!-- CV Education & Certifications Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-2.5 border-b border-slate-200 pb-1" data-i18n="cv_sec_edu">Pendidikan Formal</h4>
+              <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
+                <li><strong>Universitas Pakuan</strong> — S2 Manajemen (Lulus 2020)</li>
+                <li><strong>UIN Sunan Gunung Djati Bandung</strong> — S1 Teknik Informatika (Lulus 2013)</li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-navy-900 mb-2.5 border-b border-slate-200 pb-1" data-i18n="cv_sec_cert">Pelatihan & Seminar Pilihan</h4>
+              <ul class="space-y-1.5 text-xs text-slate-700 list-disc list-inside">
+                <li>Pelatihan Fundamental SQL with SELECT Statement</li>
+                <li>Pelatihan Dasar Pengolahan Data untuk Data Analyst</li>
+                <li class="cv-full-only">Seminar Internasional: Developing Entrepreneurship Through Value Added Business And Innovation</li>
+                <li class="cv-full-only">Seminar Nasional: Pengembangan Eco Tourism & Daya Saing Ekonomi Daerah</li>
+                <li class="cv-full-only">Seminar: Accelerating Achievement of 21st Century Education Goals</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H.13 & H.14 ASK ME (VERIFIED FAQ) & COLLABORATION CENTER -->
+    <section id="collaborate" class="py-16 sm:py-20 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          
+          <!-- Left: Verified Profile FAQ (Ask Me) -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="space-y-2">
+              <p class="text-xs font-bold uppercase tracking-widest text-emerald-600" data-i18n="faq_kicker">Tanya Profil (Data Terverifikasi)</p>
+              <h2 class="font-display font-bold text-2xl text-navy-900" data-i18n="faq_title">Pertanyaan Umum & Fokus Kolaborasi</h2>
+              <p class="text-xs sm:text-sm text-slate-500" data-i18n="faq_sub">
+                Informasi ringkas yang dikurasi langsung dari dokumen CV terlampir.
+              </p>
+            </div>
+
+            <div class="space-y-3" id="faq-container">
+              <!-- FAQ Item 1 -->
+              <details class="group rounded-xl border border-slate-200 bg-slate-50 p-4 open:bg-white open:shadow-sm transition-all" open>
+                <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm text-navy-900 list-none">
+                  <span data-i18n="faq_q1">Apa keunikan kombinasi latar belakang Didin Samsudin?</span>
+                  <span class="text-emerald-600 transition-transform group-open:rotate-180">▼</span>
+                </summary>
+                <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a1">
+                  Memadukan pemahaman teknis sistem informasi (S1 Teknik Informatika & pelatihan SQL/Data Analyst) dengan kemampuan manajerial strategis (S2 Manajemen) serta pengalaman panjang dalam tata kelola administrasi di tiga dinas pemerintahan Kabupaten Bogor.
+                </p>
+              </details>
+
+              <!-- FAQ Item 2 -->
+              <details class="group rounded-xl border border-slate-200 bg-slate-50 p-4 open:bg-white open:shadow-sm transition-all">
+                <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm text-navy-900 list-none">
+                  <span data-i18n="faq_q2">Bentuk kolaborasi atau peluang profesional apa yang relevan?</span>
+                  <span class="text-emerald-600 transition-transform group-open:rotate-180">▼</span>
+                </summary>
+                <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a2">
+                  Terbuka untuk diskusi seputar tata kelola administrasi perkantoran, dukungan operasional program, pengolahan serta penataan basis data administratif (SQL/Excel), maupun pengembangan manajemen operasional.
+                </p>
+              </details>
+
+              <!-- FAQ Item 3 -->
+              <details class="group rounded-xl border border-slate-200 bg-slate-50 p-4 open:bg-white open:shadow-sm transition-all">
+                <summary class="flex cursor-pointer items-center justify-between font-semibold text-sm text-navy-900 list-none">
+                  <span data-i18n="faq_q3">Di mana lokasi domisili saat ini?</span>
+                  <span class="text-emerald-600 transition-transform group-open:rotate-180">▼</span>
+                </summary>
+                <p class="mt-2.5 text-xs sm:text-sm text-slate-600 leading-relaxed" data-i18n="faq_a3">
+                  Berdomisili di Kota Bogor, Jawa Barat, dan memiliki pengalaman kerja di wilayah Bogor maupun Bandung.
+                </p>
+              </details>
+            </div>
+          </div>
+
+          <!-- Right: Direct Collaboration Center -->
+          <div class="lg:col-span-6">
+            <div class="rounded-2xl bg-navy-900 text-white p-6 sm:p-8 shadow-lg space-y-6">
+              <div class="space-y-2">
+                <span class="inline-block px-3 py-1 rounded-full bg-emerald-600/20 text-emerald-300 text-xs font-semibold" data-i18n="col_badge">Pusat Kolaborasi</span>
+                <h2 class="font-display font-bold text-2xl sm:text-3xl" data-i18n="col_title">Mari Terhubung & Berdiskusi</h2>
+                <p class="text-slate-300 text-sm leading-relaxed" data-i18n="col_sub">
+                  Untuk keperluan jejaring profesional, peluang karier, diskusi proyek pengolahan data, atau korespondensi resmi, silakan hubungi melalui saluran langsung di bawah ini.
+                </p>
+              </div>
+
+              <!-- Direct Action Buttons (No Fake Form Submission) -->
+              <div class="space-y-3">
+                <a href="https://wa.me/6287825780257?text=Halo%20Pak%20Didin%20Samsudin,%20saya%20melihat%20profil%20profesional%20Anda%20dan%20ingin%20berdiskusi." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm flex items-center justify-between transition-all">
+                  <span class="flex items-center gap-3">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                    <span data-i18n="btn_wa">Hubungi via WhatsApp (+62 878-2578-0257)</span>
+                  </span>
+                  <span>→</span>
+                </a>
+
+                <a href="mailto:dien.prolap@gmail.com?subject=Kolaborasi%20Profesional%20-%20Didin%20Samsudin" class="w-full py-3.5 px-5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 font-semibold text-sm flex items-center justify-between transition-all">
+                  <span class="flex items-center gap-3">
+                    <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    <span>dien.prolap@gmail.com</span>
+                  </span>
+                  <span class="text-xs text-slate-300" data-i18n="btn_email">Kirim Email</span>
+                </a>
+
+                <button type="button" onclick="copyContactEmail()" class="w-full py-2.5 px-4 rounded-xl bg-transparent hover:bg-white/5 text-slate-300 text-xs font-medium flex items-center justify-center gap-2 transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  <span id="copy-status" data-i18n="btn_copy">Salin Alamat Email</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-12 border-t border-slate-800 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="text-center sm:text-left">
+        <p class="font-display font-bold text-white text-sm">Didin Samsudin, S.T., M.M.</p>
+        <p class="mt-1 text-slate-400" data-i18n="footer_rights">Identitas Profesional & Portofolio Digital • Kota Bogor</p>
+      </div>
+      <div class="flex flex-col sm:items-end gap-2 text-center sm:text-right">
+        <a href="#top" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-white font-medium transition-colors">
+          <span data-i18n="back_to_top">Kembali ke Atas</span>
+          <span>↑</span>
+        </a>
+        <p class="text-slate-500">Created with PersonaX AI — Empowered by DPF Academy</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- H.12 DIGITAL BUSINESS CARD MODAL -->
+  <div id="card-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/65 backdrop-blur-sm p-4 no-print" role="dialog" aria-modal="true" onclick="if(event.target === this) toggleModal('card-modal', false)">
+    <div class="bg-white rounded-3xl max-w-sm w-full overflow-hidden shadow-2xl border border-slate-200 relative animate-modal">
+      <div class="h-20 bg-gradient-to-r from-navy-950 to-navy-800 relative">
+        <button type="button" onclick="toggleModal('card-modal', false)" class="absolute top-3.5 right-3.5 p-2 rounded-full bg-white/10 text-white hover:bg-white/20 transition-colors" aria-label="Tutup">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="px-6 pb-6 -mt-9 text-center space-y-3">
+        <div id="modal-avatar-wrapper" class="w-20 h-24 mx-auto rounded-2xl overflow-hidden bg-navy-900 text-white font-display font-extrabold text-2xl flex items-center justify-center shadow-md ring-4 ring-white">
+          <!-- Google Drive direct image URL for Digital Business Card -->
+          <img src="https://drive.google.com/uc?export=view&id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD" data-thumb="https://drive.google.com/thumbnail?id=1_p5sHH6PkpRPTYav-h-gq9YKekA6HGeD&sz=w1000" alt="Foto Didin Samsudin, S.T., M.M." referrerpolicy="no-referrer" class="w-full h-full object-cover object-top" onerror="if (!this.dataset.triedThumb && this.dataset.thumb) { this.dataset.triedThumb = '1'; this.src = this.dataset.thumb; } else { this.style.display='none'; this.nextElementSibling.style.display='flex'; }" />
+          <span class="hidden">DS</span>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-lg text-navy-900">Didin Samsudin, S.T., M.M.</h3>
+          <p class="text-xs text-emerald-700 font-semibold" data-i18n="card_role">Pranata Komputer & Analis Operasional</p>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 text-left text-xs space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-slate-500">WhatsApp / Telp</span>
+            <span class="font-semibold text-navy-900">+62 878-2578-0257</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-slate-500">Email</span>
+            <span class="font-semibold text-navy-900">dien.prolap@gmail.com</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-slate-500">Domisili</span>
+            <span class="font-semibold text-navy-900">Kota Bogor, Jawa Barat</span>
+          </div>
+        </div>
+
+        <!-- QR Code Status Notice (Compliant with H.12) -->
+        <div class="p-3 rounded-xl bg-slate-100 border border-dashed border-slate-300 text-[11px] text-slate-500">
+          <p class="font-semibold text-slate-700">QR Code URL Publik</p>
+          <p class="mt-0.5" data-i18n="qr_note">Menunggu konfigurasi domain publik (Vercel/Netlify) setelah deployment.</p>
+        </div>
+
+        <div class="pt-2 flex gap-2">
+          <button type="button" onclick="downloadVCard()" class="flex-1 py-2.5 px-4 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs font-semibold transition-colors">
+            Unduh vCard (.vcf)
+          </button>
+          <button type="button" onclick="toggleModal('card-modal', false)" class="py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-50">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Centralized Data & Application Logic -->
+  <script>
+    // Single Source of Truth: Updated with verified user revisions
+    const profileData = {
+      experiences: [
+        {
+          id: 6,
+          sector: 'gov',
+          period: { id: 'Januari 2024 – Sekarang', en: 'January 2024 – Present' },
+          role: { id: 'Pranata Komputer', en: 'Computer Systems Officer (Pranata Komputer)' },
+          org: 'Dinas Perumahan dan Kawasan Permukiman Kab. Bogor',
+          desc: {
+            id: 'Melaksanakan pengelolaan sistem informasi, pengolahan basis data teknis, serta dukungan infrastruktur teknologi informasi pada Dinas Perumahan dan Kawasan Permukiman Kabupaten Bogor.',
+            en: 'Executing information system management, technical database processing, and IT infrastructure support at the Bogor Regency Housing and Settlement Area Agency.'
+          },
+          tags: ['Pranata Komputer', 'Sistem Informasi & Data']
+        },
+        {
+          id: 5,
+          sector: 'gov',
+          period: { id: 'Januari 2020 – Desember 2023', en: 'January 2020 – December 2023' },
+          role: { id: 'Pelaksana Administrasi', en: 'Administrative Officer' },
+          org: 'Dinas Perdagangan dan Perindustrian Kab. Bogor',
+          desc: {
+            id: 'Melaksanakan tata kelola administrasi perkantoran, dokumentasi kedinasan, serta dukungan operasional pada urusan perdagangan dan perindustrian di tingkat kabupaten.',
+            en: 'Executing office administration governance, official documentation, and operational support for trade and industrial affairs at the regency level.'
+          },
+          tags: ['Administrasi Publik', 'Perdagangan & Perindustrian']
+        },
+        {
+          id: 4,
+          sector: 'gov',
+          period: { id: 'Januari 2017 – Desember 2019', en: 'January 2017 – December 2019' },
+          role: { id: 'Pelaksana Administrasi', en: 'Administrative Officer' },
+          org: 'Dinas Perhubungan Kab. Bogor',
+          desc: {
+            id: 'Mengelola administrasi persuratan, pengarsipan data operasional, dan koordinasi layanan kesekretariatan di lingkungan Dinas Perhubungan Kabupaten Bogor.',
+            en: 'Managed correspondence administration, operational data archiving, and secretariat service coordination within the Bogor Regency Transportation Agency.'
+          },
+          tags: ['Tata Kelola Dokumen', 'Sektor Perhubungan']
+        },
+        {
+          id: 3,
+          sector: 'gov',
+          period: { id: 'Oktober 2014 – Desember 2016', en: 'October 2014 – December 2016' },
+          role: { id: 'Pelaksana Administrasi', en: 'Administrative Officer' },
+          org: 'Dinas ESDM Kab. Bogor',
+          desc: {
+            id: 'Mendukung penyelenggaraan administrasi umum, pencatatan data program, dan pelaporan kegiatan pada Dinas Energi dan Sumber Daya Mineral Kabupaten Bogor.',
+            en: 'Supported general administration, program data recording, and activity reporting at the Bogor Regency Energy and Mineral Resources Agency.'
+          },
+          tags: ['Administrasi Pemerintahan', 'Sektor ESDM']
+        },
+        {
+          id: 2,
+          sector: 'private',
+          period: { id: 'Oktober 2013 – Desember 2013', en: 'October 2013 – December 2013' },
+          role: { id: 'IT Office', en: 'IT Office' },
+          org: 'PT. Sumber Alfaria Trijaya',
+          desc: {
+            id: 'Menangani dukungan operasional teknologi informasi perkantoran, pemeliharaan perangkat kerja, dan kelancaran sistem aplikasi harian perusahaan ritel.',
+            en: 'Handled office IT operational support, workstation maintenance, and daily retail enterprise application continuity.'
+          },
+          tags: ['IT Support', 'Operasional Ritel']
+        },
+        {
+          id: 1,
+          sector: 'private',
+          period: { id: 'Agustus 2006 – Agustus 2007', en: 'August 2006 – August 2007' },
+          role: { id: 'Trading Officer', en: 'Trading Officer' },
+          org: 'PT. Yomart Rukun Selalu',
+          desc: {
+            id: 'Melaksanakan koordinasi operasional perdagangan ritel, pemantauan distribusi produk, dan administrasi transaksi komersial.',
+            en: 'Executed retail trading operational coordination, product distribution monitoring, and commercial transaction administration.'
+          },
+          tags: ['Trading Operations', 'Ritel Modern']
+        }
+      ],
+
+      translations: {
+        id: {
+          nav_about: 'Tentang',
+          nav_expertise: 'Kompetensi',
+          nav_journey: 'Perjalanan Karier',
+          nav_education: 'Pendidikan & Pelatihan',
+          nav_cv: 'Smart CV',
+          nav_contact: 'Kolaborasi',
+          nav_card: 'Kartu Digital',
+          hero_badge: 'Kota Bogor, Jawa Barat • Tersedia untuk Kolaborasi Profesional',
+          hero_headline: 'Spesialis Administrasi Publik, Manajemen Operasional & Pengolahan Data',
+          hero_statement: 'Menjembatani tata kelola administrasi pemerintahan lintas sektor dengan ketajaman manajemen strategis (M.M.) dan fondasi rekayasa informatika serta analisis data berbasis SQL (S.T.) untuk mendukung pelayanan publik yang terstruktur, akurat, dan adaptif.',
+          pill_1: 'Tata Kelola Administrasi Publik',
+          pill_2: 'Manajemen Strategis & Operasional',
+          pill_3: 'Pengolahan Data & SQL',
+          pill_4: 'Dukungan Sistem & IT Office',
+          cta_cv: 'Lihat & Cetak Smart CV',
+          cta_expertise: 'Eksplorasi Kompetensi',
+          cta_contact: 'Hubungi Saya',
+          card_role: 'Pranata Komputer & Analis Operasional',
+          meta_edu_label: 'Pendidikan Tertinggi',
+          meta_tech_label: 'Latar Belakang Teknis',
+          meta_exp_label: 'Pengabdian Publik',
+          meta_exp_val: '2014 – Sekarang (4 Dinas)',
+          meta_loc_label: 'Domisili',
+          btn_vcard: 'Simpan Kontak (vCard .vcf)',
+          stat_1_lbl: 'Kualifikasi Akademis',
+          stat_1_sub: 'Multidisiplin Teknologi & Bisnis',
+          stat_2_lbl: 'Pengalaman Sektor Publik',
+          stat_2_val: '4 Perangkat Daerah',
+          stat_2_sub: 'ESDM, Dishub, Disdagin & DPKP Kab. Bogor',
+          stat_3_lbl: 'Pengalaman Korporasi',
+          stat_3_val: '2 Perusahaan Ritel',
+          stat_3_sub: 'IT Office & Trading Officer',
+          stat_4_lbl: 'Fokus Pengembangan',
+          stat_4_sub: 'Sistem Informasi, SQL & Tata Kelola',
+          about_kicker: 'Profil Profesional',
+          about_title: 'Sinergi Disiplin Teknologi & Tata Kelola Manajemen',
+          about_sub: 'Rekam jejak lintas sektor swasta ritel dan empat perangkat daerah strategis di Kabupaten Bogor.',
+          about_p1: 'Saya adalah seorang profesional administrasi, tata kelola sistem informasi, dan manajemen operasional dengan latar belakang akademis multidisiplin: Sarjana Teknik Informatika (S.T.) dari UIN Sunan Gunung Djati Bandung dan Magister Manajemen (M.M.) dari Universitas Pakuan Bogor. Kombinasi kompetensi ini membentuk pola kerja yang sistematis, berbasis data, serta berorientasi pada efektivitas organisasi.',
+          about_p2: 'Perjalanan karier saya dimulai dari sektor ritel modern sebagai Trading Officer di PT. Yomart Rukun Selalu dan IT Office di PT. Sumber Alfaria Trijaya, yang mengasah ketelitian operasional serta pemahaman infrastruktur teknologi informasi perkantoran. Sejak tahun 2014, saya mendedikasikan kompetensi saya di lingkungan Pemerintah Kabupaten Bogor—berturut-turut di Dinas ESDM, Dinas Perhubungan, dan Dinas Perdagangan dan Perindustrian sebagai Pelaksana Administrasi, serta sejak Januari 2024 mengemban amanah sebagai Pranata Komputer di Dinas Perumahan dan Kawasan Permukiman Kabupaten Bogor.',
+          about_p3: 'Untuk menjawab kebutuhan modernisasi birokrasi dan analisis kebijakan berbasis bukti, saya terus memperbarui kapabilitas teknis melalui pelatihan pengolahan data dan basis data (Fundamental SQL dan Data Analyst Fundamentals), serta aktif mengikuti forum strategis seputar kewirausahaan, daya saing ekonomi daerah, dan inovasi pendidikan abad ke-21.',
+          ethical_note: 'Catatan Etika & Independensi: Situs ini merupakan portofolio dan identitas profesional pribadi milik Didin Samsudin, S.T., M.M. Seluruh informasi disusun berdasarkan rekam jejak terverifikasi dan tidak merupakan pernyataan atau representasi resmi dari instansi pemerintah tempat bekerja.',
+          exp_kicker: 'Pusat Kompetensi',
+          exp_title: 'Kapabilitas Inti & Solusi Operasional',
+          exp_sub: 'Setiap klaster kompetensi didukung langsung oleh latar belakang pendidikan formal, sertifikasi pelatihan, dan pengalaman kerja nyata.',
+          label_problem: 'Masalah yang Diselesaikan:',
+          c1_title: 'Tata Kelola Administrasi Pemerintahan',
+          c1_desc: 'Pengelolaan korespondensi kedinasan, kearsipan terstruktur, dokumentasi program kerja, serta koordinasi layanan administrasi publik yang tertib dan akuntabel.',
+          c1_solve: 'Meminimalisir hambatan birokrasi internal melalui standarisasi alur dokumen dan ketepatan pelaporan lintas unit.',
+          c2_title: 'Manajemen Operasional & Pengembangan Bisnis',
+          c2_desc: 'Perencanaan operasional, evaluasi efisiensi kerja, serta pemahaman dinamika perdagangan, ritel, dan pengembangan potensi ekonomi daerah.',
+          c2_solve: 'Menyelaraskan eksekusi harian di lapangan dengan target strategis organisasi dan kepatuhan regulasi.',
+          c3_title: 'Pengolahan Data & Kueri Basis Data (SQL)',
+          c3_desc: 'Ekstraksi, pembersihan, dan pengorganisasian data terstruktur menggunakan perintah SQL (SELECT) serta prinsip dasar analisis data untuk penyusunan laporan manajerial.',
+          c3_solve: 'Mengubah kumpulan data mentah administratif menjadi rekapitulasi yang rapi, valid, dan siap dievaluasi pimpinan.',
+          c4_title: 'Dukungan Infrastruktur IT & Digitalisasi Perkantoran',
+          c4_desc: 'Pemecahan masalah perangkat lunak dan keras perkantoran, optimalisasi alur kerja digital, serta adaptasi sistem informasi manajemen.',
+          c4_solve: 'Menjaga kelangsungan operasional sistem kerja harian serta menjembatani komunikasi antara pengguna non-teknis dan tim IT.',
+          journey_kicker: 'Rekam Jejak Kronologis',
+          journey_title: 'Perjalanan Karier & Pengalaman Kerja',
+          filter_all: 'Semua (6)',
+          filter_gov: 'Pemerintahan (4)',
+          filter_private: 'Sektor Swasta (2)',
+          edu_kicker: 'Fondasi Akademis',
+          edu_title: 'Riwayat Pendidikan',
+          deg_s2: 'Magister (S2)',
+          maj_s2: 'Program Studi Manajemen (M.M.)',
+          deg_s1: 'Sarjana (S1)',
+          maj_s1: 'Program Studi Teknik Informatika (S.T.)',
+          cert_kicker: 'Pengembangan Kompetensi',
+          cert_title: 'Pelatihan Teknis & Seminar',
+          tag_training: 'Pelatihan Teknis Data',
+          tr1_desc: 'Penguasaan kueri dasar ekstraksi, pemfilteran, dan pengurutan data relasional untuk kebutuhan pelaporan.',
+          tr2_desc: 'Metodologi pembersihan, validasi, dan penyusunan struktur data siap analisis bagi pengambil keputusan.',
+          sem_header: 'Seminar Nasional & Internasional',
+          sem1_note: 'Fokus pada inovasi nilai tambah bisnis dan daya saing ekonomi global.',
+          sem2_note: 'Relevan dengan penguatan sektor ekonomi dan potensi wilayah daerah.',
+          sem3_note: 'Pengembangan kapasitas sumber daya manusia dan pembelajaran berkelanjutan.',
+          cv_title: 'Curriculum Vitae Interaktif',
+          cv_full: 'CV Lengkap',
+          cv_compact: 'Ringkasan 1 Halaman',
+          cv_print: 'Cetak / Simpan PDF',
+          cv_sec_summary: 'Ringkasan Profesional',
+          cv_summary_text: 'Profesional Pranata Komputer, administrasi publik, dan manajemen operasional dengan gelar Magister Manajemen (Universitas Pakuan) dan Sarjana Teknik Informatika (UIN Sunan Gunung Djati Bandung). Berpengalaman lebih dari 10 tahun di empat instansi Pemerintah Kabupaten Bogor (Dinas ESDM, Dinas Perhubungan, Dinas Perdagangan dan Perindustrian, serta Dinas Perumahan dan Kawasan Permukiman), didukung pengalaman sektor ritel sebagai IT Office dan Trading Officer, serta kompetensi pengolahan data berbasis SQL.',
+          cv_sec_exp: 'Pengalaman Kerja',
+          cv_sec_edu: 'Pendidikan Formal',
+          cv_sec_cert: 'Pelatihan & Seminar Pilihan',
+          faq_kicker: 'Tanya Profil (Data Terverifikasi)',
+          faq_title: 'Pertanyaan Umum & Fokus Kolaborasi',
+          faq_sub: 'Informasi ringkas yang dikurasi langsung dari dokumen CV terlampir.',
+          faq_q1: 'Apa keunikan kombinasi latar belakang Didin Samsudin?',
+          faq_a1: 'Memadukan pemahaman teknis sistem informasi (S1 Teknik Informatika, Pranata Komputer & pelatihan SQL/Data Analyst) dengan kemampuan manajerial strategis (S2 Manajemen) serta pengalaman panjang dalam tata kelola administrasi di empat dinas pemerintahan Kabupaten Bogor.',
+          faq_q2: 'Bentuk kolaborasi atau peluang profesional apa yang relevan?',
+          faq_a2: 'Terbuka untuk diskusi seputar tata kelola sistem informasi, administrasi perkantoran, dukungan operasional program, pengolahan serta penataan basis data administratif (SQL/Excel), maupun pengembangan manajemen operasional.',
+          faq_q3: 'Di mana lokasi domisili saat ini?',
+          faq_a3: 'Berdomisili di Kota Bogor, Jawa Barat, dan memiliki pengalaman kerja di wilayah Bogor maupun Bandung.',
+          col_badge: 'Pusat Kolaborasi',
+          col_title: 'Mari Terhubung & Berdiskusi',
+          col_sub: 'Untuk keperluan jejaring profesional, peluang karier, diskusi proyek pengolahan data, atau korespondensi resmi, silakan hubungi melalui saluran langsung di bawah ini.',
+          btn_wa: 'Hubungi via WhatsApp (+62 878-2578-0257)',
+          btn_email: 'Kirim Email',
+          btn_copy: 'Salin Alamat Email',
+          footer_rights: 'Identitas Profesional & Portofolio Digital • Kota Bogor',
+          back_to_top: 'Kembali ke Atas',
+          qr_note: 'Menunggu konfigurasi domain publik (Vercel/Netlify) setelah deployment.'
+        },
+        en: {
+          nav_about: 'About',
+          nav_expertise: 'Expertise',
+          nav_journey: 'Career Journey',
+          nav_education: 'Education & Training',
+          nav_cv: 'Smart CV',
+          nav_contact: 'Collaborate',
+          nav_card: 'Digital Card',
+          hero_badge: 'Bogor City, West Java • Open for Professional Collaboration',
+          hero_headline: 'Public Administration, Operations Management & Data Processing Specialist',
+          hero_statement: 'Bridging cross-sector public administration governance with strategic management acumen (M.M.) and informatics engineering & SQL data analysis foundations (S.T.) to deliver structured, accurate, and adaptive public service operations.',
+          pill_1: 'Public Administration Governance',
+          pill_2: 'Strategic & Operations Management',
+          pill_3: 'Data Processing & SQL',
+          pill_4: 'IT Office & System Support',
+          cta_cv: 'View & Print Smart CV',
+          cta_expertise: 'Explore Expertise',
+          cta_contact: 'Contact Me',
+          card_role: 'Computer Systems Officer & Operations Analyst',
+          meta_edu_label: 'Highest Degree',
+          meta_tech_label: 'Technical Foundation',
+          meta_exp_label: 'Public Service',
+          meta_exp_val: '2014 – Present (4 Agencies)',
+          meta_loc_label: 'Location',
+          btn_vcard: 'Save Contact (vCard .vcf)',
+          stat_1_lbl: 'Academic Qualification',
+          stat_1_sub: 'Multidisciplinary Tech & Business',
+          stat_2_lbl: 'Public Sector Experience',
+          stat_2_val: '4 Regional Agencies',
+          stat_2_sub: 'ESDM, Dishub, Disdagin & DPKP Bogor',
+          stat_3_lbl: 'Corporate Experience',
+          stat_3_val: '2 Retail Enterprises',
+          stat_3_sub: 'IT Office & Trading Officer',
+          stat_4_lbl: 'Core Upskilling',
+          stat_4_sub: 'Information Systems & SQL Data',
+          about_kicker: 'Professional Profile',
+          about_title: 'Synergy of Information Technology & Management Governance',
+          about_sub: 'Proven track record across private retail enterprises and four strategic government agencies in Bogor Regency.',
+          about_p1: 'I am an information systems, administration, and operations management professional holding multidisciplinary academic degrees: a Bachelor of Informatics Engineering (S.T.) from UIN Sunan Gunung Djati Bandung and a Master of Management (M.M.) from Universitas Pakuan Bogor. This combination fosters a systematic, data-driven, and efficiency-oriented approach to organizational workflows.',
+          about_p2: 'My career began in the modern retail sector as a Trading Officer at PT. Yomart Rukun Selalu and IT Office at PT. Sumber Alfaria Trijaya, sharpening operational precision and enterprise IT infrastructure support. Since 2014, I have dedicated my capabilities to the Bogor Regency Government—serving consecutively at the Energy & Mineral Resources Agency (ESDM), Transportation Agency (Dishub), and Trade & Industry Agency (Disdagin) as an Administrative Officer, and since January 2024 as a Computer Systems Officer (Pranata Komputer) at the Housing and Settlement Area Agency (DPKP) of Bogor Regency.',
+          about_p3: 'To support modern bureaucratic efficiency and evidence-based reporting, I continuously upgrade my technical capabilities through SQL and Data Analyst training, alongside participating in strategic forums on entrepreneurship, regional economic competitiveness, and 21st-century education.',
+          ethical_note: 'Ethics & Independence Notice: This website represents the personal professional identity and digital portfolio of Didin Samsudin, S.T., M.M. All content is derived from verified records and does not constitute an official statement or representation of any government agency.',
+          exp_kicker: 'Expertise Center',
+          exp_title: 'Core Capabilities & Operational Solutions',
+          exp_sub: 'Every competency cluster is directly substantiated by formal degrees, technical certifications, and hands-on work experience.',
+          label_problem: 'Problems Solved:',
+          c1_title: 'Public Administration Governance',
+          c1_desc: 'Managing official correspondence, structured archiving, program documentation, and accountable public administration coordination.',
+          c1_solve: 'Minimizing internal bureaucratic bottlenecks through standardized document workflows and timely cross-unit reporting.',
+          c2_title: 'Operations Management & Business Development',
+          c2_desc: 'Operational planning, workflow efficiency evaluation, and solid understanding of trade, retail dynamics, and regional economic development.',
+          c2_solve: 'Aligning daily field execution with strategic organizational objectives and regulatory compliance.',
+          c3_title: 'Data Processing & Database Querying (SQL)',
+          c3_desc: 'Structured data extraction, cleaning, and organization using SQL (SELECT) queries and core data analysis principles for managerial reporting.',
+          c3_solve: 'Transforming raw administrative records into clean, validated summaries ready for executive evaluation.',
+          c4_title: 'IT Infrastructure Support & Office Digitalization',
+          c4_desc: 'Office hardware and software troubleshooting, digital workflow optimization, and management information system adaptation.',
+          c4_solve: 'Ensuring uninterrupted daily system operations while bridging communication between non-technical staff and IT teams.',
+          journey_kicker: 'Chronological Track Record',
+          journey_title: 'Career Journey & Work Experience',
+          filter_all: 'All (6)',
+          filter_gov: 'Government (4)',
+          filter_private: 'Private Sector (2)',
+          edu_kicker: 'Academic Foundation',
+          edu_title: 'Education History',
+          deg_s2: 'Master’s Degree (S2)',
+          maj_s2: 'Master of Management (M.M.)',
+          deg_s1: 'Bachelor’s Degree (S1)',
+          maj_s1: 'Informatics Engineering (S.T.)',
+          cert_kicker: 'Capability Development',
+          cert_title: 'Technical Training & Seminars',
+          tag_training: 'Data Technical Training',
+          tr1_desc: 'Proficiency in relational database querying, filtering, and sorting for structured reporting.',
+          tr2_desc: 'Methodologies for data cleaning, validation, and structuring datasets for analytical decision-making.',
+          sem_header: 'National & International Seminars',
+          sem1_note: 'Focused on value-added business innovation and global economic competitiveness.',
+          sem2_note: 'Relevant to strengthening regional economic sectors and local potential.',
+          sem3_note: 'Human capital capacity building and continuous learning.',
+          cv_title: 'Interactive Curriculum Vitae',
+          cv_full: 'Full CV',
+          cv_compact: '1-Page Summary',
+          cv_print: 'Print / Save PDF',
+          cv_sec_summary: 'Professional Summary',
+          cv_summary_text: 'Computer Systems Officer (Pranata Komputer), public administration, and operations management professional holding a Master of Management (Universitas Pakuan) and Bachelor of Informatics Engineering (UIN Sunan Gunung Djati Bandung). Over 10 years of experience across four Bogor Regency Government agencies (ESDM, Transportation, Trade & Industry, and Housing & Settlement Area), complemented by retail sector experience as IT Office and Trading Officer, plus SQL data processing skills.',
+          cv_sec_exp: 'Work Experience',
+          cv_sec_edu: 'Formal Education',
+          cv_sec_cert: 'Selected Training & Seminars',
+          faq_kicker: 'Ask Profile (Verified Data)',
+          faq_title: 'Frequently Asked Questions & Collaboration Focus',
+          faq_sub: 'Concise insights curated directly from verified CV records.',
+          faq_q1: 'What makes Didin Samsudin’s background distinctive?',
+          faq_a1: 'Combines technical information systems knowledge (B.Eng. in Informatics, Pranata Komputer & SQL/Data Analyst training) with strategic management skills (M.M.) and a decade of administrative governance across four Bogor Regency government agencies.',
+          faq_q2: 'What types of collaboration or opportunities are most relevant?',
+          faq_a2: 'Open to discussions regarding information systems management, office administration governance, program operational support, administrative database structuring (SQL/Excel), and operations management.',
+          faq_q3: 'Where is your current base of location?',
+          faq_a3: 'Based in Bogor City, West Java, with professional experience across both Bogor and Bandung.',
+          col_badge: 'Collaboration Center',
+          col_title: 'Let’s Connect & Discuss',
+          col_sub: 'For professional networking, career opportunities, data administration projects, or formal correspondence, please reach out via the direct channels below.',
+          btn_wa: 'Connect via WhatsApp (+62 878-2578-0257)',
+          btn_email: 'Send Email',
+          btn_copy: 'Copy Email Address',
+          footer_rights: 'Professional Identity & Digital Portfolio • Bogor City',
+          back_to_top: 'Back to Top',
+          qr_note: 'Awaiting public domain configuration (Vercel/Netlify) upon deployment.'
+        }
+      }
+    };
+
+    let currentLang = 'id';
+    let currentFilter = 'all';
+    let currentCvMode = 'full';
+
+    // Initialize Page
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        renderExperiences();
+        renderCvExperiences();
+      } catch (err) {
+        console.error('Initialization error:', err);
+      }
+    });
+
+    // Switch Language (ID / EN)
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      // Update Toggle Button Styles
+      const btnId = document.getElementById('btn-id');
+      const btnEn = document.getElementById('btn-en');
+      if (lang === 'id') {
+        btnId.className = 'px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-navy-900 shadow-sm transition-all';
+        btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-navy-900 transition-all';
+      } else {
+        btnEn.className = 'px-2.5 py-1 text-xs font-semibold rounded-md bg-white text-navy-900 shadow-sm transition-all';
+        btnId.className = 'px-2.5 py-1 text-xs font-semibold rounded-md text-slate-600 hover:text-navy-900 transition-all';
+      }
+
+      // Translate Static Text Elements
+      const dict = profileData.translations[lang];
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      // Re-render Dynamic Lists
+      renderExperiences();
+      renderCvExperiences();
+    }
+
+    // Filter Experience Timeline
+    function filterExperience(sector) {
+      currentFilter = sector;
+      document.querySelectorAll('.exp-filter-btn').forEach(btn => {
+        btn.className = 'exp-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:bg-slate-100 transition-all';
+      });
+      const activeBtn = document.getElementById(`filter-${sector}`);
+      if (activeBtn) {
+        activeBtn.className = 'exp-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-navy-900 text-white shadow-sm transition-all';
+      }
+      renderExperiences();
+    }
+
+    // Render Experience Timeline Cards
+    function renderExperiences() {
+      const container = document.getElementById('experience-list');
+      const filtered = profileData.experiences.filter(item => currentFilter === 'all' || item.sector === currentFilter);
+
+      container.innerHTML = filtered.map((item, idx) => {
+        const isGov = item.sector === 'gov';
+        const badgeColor = isGov ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-800 border-amber-200';
+        const sectorLabel = isGov
+          ? (currentLang === 'id' ? 'Instansi Pemerintah' : 'Government Agency')
+          : (currentLang === 'id' ? 'Sektor Swasta' : 'Private Sector');
+
+        return `
+          <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+            <!-- Timeline Dot -->
+            <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-slate-50 ${isGov ? 'bg-emerald-600' : 'bg-navy-900'} text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10">
+              <span class="text-xs font-bold">${filtered.length - idx}</span>
+            </div>
+
+            <!-- Card -->
+            <div class="w-[calc(100%-3.5rem)] md:w-[calc(50%-2.5rem)] bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-sm hover:border-emerald-600/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-emerald-700">${item.period[currentLang]}</span>
+                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${badgeColor}">${sectorLabel}</span>
+              </div>
+              <h3 class="font-display font-bold text-base sm:text-lg text-navy-900">${item.role[currentLang]}</h3>
+              <p class="text-xs sm:text-sm font-semibold text-slate-600 mb-2.5">${item.org}</p>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${item.desc[currentLang]}</p>
+              <div class="mt-3 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+                ${item.tags.map(t => `<span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[11px] font-medium">${t}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Render Smart CV Experience Section
+    function renderCvExperiences() {
+      const container = document.getElementById('cv-exp-container');
+      container.innerHTML = profileData.experiences.map(item => `
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 pb-2 border-b border-slate-100 last:border-0">
+          <div>
+            <p class="font-bold text-navy-900">${item.role[currentLang]} — <span class="font-semibold text-slate-700">${item.org}</span></p>
+            <p class="cv-full-only text-xs text-slate-600 mt-0.5">${item.desc[currentLang]}</p>
+          </div>
+          <span class="text-xs font-semibold text-emerald-700 shrink-0">${item.period[currentLang]}</span>
+        </div>
+      `).join('');
+
+      // Apply current CV mode visibility
+      setCvMode(currentCvMode);
+    }
+
+    // Toggle Smart CV Compact vs Full Mode
+    function setCvMode(mode) {
+      currentCvMode = mode;
+      const btnFull = document.getElementById('cv-mode-full');
+      const btnCompact = document.getElementById('cv-mode-compact');
+
+      if (mode === 'full') {
+        btnFull.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white transition-all';
+        btnCompact.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-all';
+        document.querySelectorAll('.cv-full-only').forEach(el => el.classList.remove('hidden'));
+      } else {
+        btnCompact.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy-900 text-white transition-all';
+        btnFull.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-navy-900 transition-all';
+        document.querySelectorAll('.cv-full-only').forEach(el => el.classList.add('hidden'));
+      }
+    }
+
+    // Local Browser Profile Photo Upload (No Server Storage / Privacy Safe)
+    function handlePhotoUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const imgTag = `<img src="${e.target.result}" alt="Foto Profil Didin Samsudin, S.T., M.M." class="w-full h-full object-cover object-top" />`;
+        ['avatar-wrapper', 'cv-avatar-wrapper', 'modal-avatar-wrapper'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.innerHTML = imgTag;
+        });
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Download vCard (.vcf)
+    function downloadVCard() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'N:Samsudin;Didin;;;S.T., M.M.',
+        'FN:Didin Samsudin, S.T., M.M.',
+        'TITLE:Pranata Komputer & Operations Specialist',
+        'TEL;TYPE=CELL,VOICE:+6287825780257',
+        'EMAIL;TYPE=PREF,INTERNET:dien.prolap@gmail.com',
+        'ADR;TYPE=HOME:;;Kota Bogor;Jawa Barat;;Indonesia',
+        'END:VCARD'
+      ].join('\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'Didin_Samsudin_ST_MM.vcf');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+    }
+
+    // Copy Email using Safe Fallback (execCommand)
+    function copyContactEmail() {
+      const tempInput = document.createElement('input');
+      tempInput.value = 'dien.prolap@gmail.com';
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand('copy');
+        const statusEl = document.getElementById('copy-status');
+        statusEl.textContent = currentLang === 'id' ? 'Email berhasil disalin!' : 'Email copied!';
+        setTimeout(() => {
+          statusEl.textContent = profileData.translations[currentLang].btn_copy;
+        }, 2500);
+      } catch (err) {
+        console.error('Copy failed', err);
+      }
+      document.body.removeChild(tempInput);
+    }
+
+    // Modal & Mobile Menu Controls
+    function toggleModal(id, show) {
+      const modal = document.getElementById(id);
+      if (show) {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
